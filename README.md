@@ -27,7 +27,7 @@ Circuit classes: previous-token, induction, name-mover, bracket-matching, first-
 
 QLoRA fine-tune of `Qwen/Qwen2.5-Coder-7B-Instruct` on the dataset (964 ChatML examples, completion-only loss, r=16, 3 epochs, final loss 0.037). Given a circuit's architecture metadata and activation signature, it outputs an executable `circuit_logic(tokens)` program reproducing the circuit's algorithm.
 
-**Weights:** see the [Releases](../../releases) page (`MindReader-7B-v1.zip`, LoRA adapter, 161 MB) and `model/` for the adapter config.
+**Weights:** [MindReader-7B-v1 on Hugging Face](https://huggingface.co/stube123890/MindReader-7B-v1) (LoRA adapter, 161 MB); `model/` in this repo carries the adapter config and model card. The dataset is also on Hugging Face: [MindReader-10k](https://huggingface.co/datasets/stube123890/MindReader-10k).
 
 ## Blind benchmark
 
