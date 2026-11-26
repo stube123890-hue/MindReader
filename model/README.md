@@ -23,4 +23,9 @@ On 15 held-out circuits from google/gemma-2-2b and meta-llama/Llama-3.2-1B (neve
 
 ## Files
 
-The full adapter weights are on the GitHub Releases page (`MindReader-7B-v1.zip`) and on the Hugging Face model repo. This folder carries the adapter and tokenizer configs.
+This repo holds the full adapter weights (`adapter_model.safetensors`) plus tokenizer and config files. Load with PEFT on top of Qwen/Qwen2.5-Coder-7B-Instruct.
+
+## Links
+
+- Code and project: https://github.com/stube123890-hue/MindReader
+- Dataset: https://huggingface.co/datasets/stube123890/MindReader-10k
